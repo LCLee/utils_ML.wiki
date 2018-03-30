@@ -1,4 +1,4 @@
-# DRY_don't repeat yourself
+# DRY
 # Hyper-Parameter
 ## skopt 
 * https://scikit-optimize.github.io/
