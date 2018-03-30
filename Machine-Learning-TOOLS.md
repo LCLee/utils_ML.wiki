@@ -54,10 +54,21 @@
 ### ML review
 * http://transferlearning.xyz/
 ### DL
-* 
-
-##
-
+* fine-tuning
+* Deep Learning of Representations for Unsupervised and Transfer Learning
+## GANs
+* 比起几何不变性、插值、随机噪声等，GANs提供了探索性数据增强的思路，follow ICLR 2018
+* https://medium.com/%40pfferreira
+## Ensemble Learning
+* boosting bagging stacking
+* attention local weighted
+* 关注集成学习方法的硬件加速
+### StackNet
+* https://github.com/kaz-Anova/StackNet
+### Xgboost
+* https://github.com/dmlc/xgboost
+### LightGBM
+* https://github.com/Microsoft/LightGBM
 
 ***
 
@@ -72,7 +83,9 @@
 * Gridsearch
 * Random search
 * Bayesian optimization
-## +++
+
+***
+
 # Visualization
 ## workshop 
 * http://icmlviz.github.io/
@@ -87,5 +100,7 @@
 ## visual DL
 * http://visualdl.paddlepaddle.org/
 
+***
+
 # reference 
-## https://juejin.im/post/59edb21251882546d71e8232
+## Paper整理中
