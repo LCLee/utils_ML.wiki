@@ -83,6 +83,8 @@
 * Gridsearch
 * Random search
 * Bayesian optimization
+## Hyperopt
+* http://hyperopt.github.io/hyperopt/
 
 ***
 
